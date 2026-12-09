@@ -1,6 +1,6 @@
 # syntax = docker/dockerfile:1
 
-FROM node:24-slim AS base
+FROM node:26-slim AS base
 
 WORKDIR /app
 
@@ -45,7 +45,7 @@ ENV NODE_ENV="production"
 ENV ADDRESS_HEADER="cf-connecting-ip"
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=30s --retries=3 \
-  CMD ["node", "-e", "const p=process.env.PORT||3000;fetch('http://127.0.0.1:'+p+'/api/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+    CMD ["node", "-e", "const p=process.env.PORT||3000;fetch('http://127.0.0.1:'+p+'/api/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
 
 # Start the server by default, this can be overwritten at runtime
 EXPOSE 3000
