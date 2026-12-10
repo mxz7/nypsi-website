@@ -11,7 +11,7 @@ ENV PATH="$PNPM_HOME:$PATH"
 ENV CI="true"
 
 # install pnpm
-RUN corepack enable pnpm
+RUN npm install --global pnpm@11.28.13
 
 # dependencies
 COPY --link .npmrc package.json pnpm-lock.yaml pnpm-workspace.yaml ./
