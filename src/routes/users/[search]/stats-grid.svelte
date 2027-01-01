@@ -11,9 +11,8 @@
     Globe,
     Trophy,
     Vote,
-    type IconProps,
+    type LucideIcon,
   } from "@lucide/svelte";
-  import type { Component } from "svelte";
 
   type Props = {
     baseData: Awaited<ReturnType<typeof getBaseData>>;
@@ -27,7 +26,7 @@
   type CardData = {
     label: string;
     value: string;
-    icon: Component<IconProps, {}, "">;
+    icon: LucideIcon;
   };
 
   const cards: CardData[] = $derived([
