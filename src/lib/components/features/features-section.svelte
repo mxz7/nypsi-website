@@ -1,12 +1,12 @@
 <script lang="ts">
-  import { type IconProps } from "@lucide/svelte";
-  import { onMount, type Component } from "svelte";
+  import { type LucideIcon } from "@lucide/svelte";
+  import { onMount } from "svelte";
 
   interface Props {
     title: string;
     list: string[];
     image: string;
-    Icon: Component<IconProps, {}, "">;
+    Icon: LucideIcon;
     flipped: boolean;
   }
 
