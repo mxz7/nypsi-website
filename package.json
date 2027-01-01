@@ -39,7 +39,7 @@
     "prettier": "3.9.10",
     "prettier-plugin-svelte": "4.1.1",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "prisma": "7.10.1",
+    "prisma": "8.0.1",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
     "tailwindcss": "4.3.5",
